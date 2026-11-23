@@ -1,0 +1,17 @@
+{
+  "order_id": "00000000-0000-4000-8000-000000000000",
+  "receipt_no": 1,
+  "product_id": "00000000-0000-4000-8000-000000000001",
+  "product": "Sample product",
+  "product_url": null,
+  "quantity": 1,
+  "amount": "9.00",
+  "amount_cents": 900,
+  "currency": "USD",
+  "payment": "usdc",
+  "buyer_email": "buyer@example.com",
+  "buyer_wallet": null,
+  "source": "store",
+  "order_url": null,
+  "paid_at": "2026-01-01T00:00:00.000Z"
+}

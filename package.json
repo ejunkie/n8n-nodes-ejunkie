@@ -1,0 +1,55 @@
+{
+  "name": "n8n-nodes-ejunkie",
+  "version": "0.1.0",
+  "description": "ejunkie for n8n: trigger on each paid sale, create and update products, add codes, publish.",
+  "keywords": [
+    "n8n-community-node-package",
+    "ejunkie",
+    "digital products",
+    "ecommerce"
+  ],
+  "license": "MIT",
+  "homepage": "https://ejunkie.net/docs/seller-api",
+  "author": {
+    "name": "ejunkie (Sine Info Ventures Pvt Ltd)",
+    "email": "accounts@sineventures.com"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease",
+    "test": "n8n-node build && node test/run.mjs"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/EjunkieApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Ejunkie/Ejunkie.node.js",
+      "dist/nodes/EjunkieTrigger/EjunkieTrigger.node.js"
+    ],
+    "strict": true
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "0.57.4",
+    "eslint": "9.39.4",
+    "prettier": "3.8.3",
+    "release-it": "20.2.0",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ejunkie/n8n-nodes-ejunkie.git"
+  }
+}

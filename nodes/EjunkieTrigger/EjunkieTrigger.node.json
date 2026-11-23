@@ -1,0 +1,10 @@
+{
+  "node": "n8n-nodes-ejunkie.ejunkieTrigger",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Sales"],
+  "resources": {
+    "credentialDocumentation": [{ "url": "https://ejunkie.net/docs/seller-api" }],
+    "primaryDocumentation": [{ "url": "https://ejunkie.net/docs/seller-api" }]
+  }
+}
