@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-ejunkie",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "ejunkie for n8n: trigger on each paid sale, create and update products, add codes, publish.",
   "keywords": [
     "n8n-community-node-package",
@@ -50,6 +50,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ejunkie/n8n-nodes-ejunkie.git"
+    "url": "git+https://github.com/ejunkie/n8n-nodes-ejunkie.git"
   }
 }
